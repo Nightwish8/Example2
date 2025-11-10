@@ -1,0 +1,83 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+header{
+    display:flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+    border-bottom: 1px solid rgb(182, 182, 182);
+}
+main{
+    
+}
+.stroke{
+    display:flex;
+    gap: 10px;
+    color: rgb(94, 94, 94);
+}
+.Logo{
+    font-size: x-large;
+    font-weight: bolder;
+}
+.mainBox{
+    display: flex;
+    justify-content: center; 
+    height: 80vh; 
+    align-items: center; 
+    flex-direction: column;
+    text-align: center;
+}
+.slider{
+    padding: 0 60px;
+}
+.slider_head{
+    display: flex;
+    justify-content: space-between;
+}
+.slider_buttons{
+    display: flex;
+    gap: 50px;
+    font-size: 30px;
+    font-weight: bolder;
+}
+.slider_main{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.slider_item{
+    padding: 15px;
+    background-color: rgb(197, 197, 197);
+    border: 1px solid rgb(155, 155, 155);
+    border-radius: 5px;
+    height: 180px;
+}
+.classbold{
+    font-weight: bolder;
+    font-size: 40px;
+}
+.buttonClass{
+    background-color: black;
+    color: white;
+    padding: 7px 80px;
+    border-radius: 6px;
+    transition: 0.2s;
+    border: 0;
+}
+.buttonClass:hover{
+    cursor: pointer;
+    background-color: rgb(53, 52, 52);
+    /* padding: 8px 85px; */
+    /* transition: 0.2s; */
+    box-shadow: 5px 4px 8px rgba(0,0,0, 1);
+    transform: translateY(-2px);
+}
+.buttonClass:active{
+    background-color: rgb(143, 143, 143);
+    transform: translateY(0);
+}
+.mainText{
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
